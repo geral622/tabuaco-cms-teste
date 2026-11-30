@@ -1,5 +1,5 @@
 ---
-titulo: Notícia atualizada automaticamente pelo Pages CMS
+titulo: Notícia atualizada automaticamente pelo Pages CMS | RUI BARRADAS
 data: 2026-11-30
 resumo: Esta notícia foi criada através do Pages CMS.
 texto: >-
