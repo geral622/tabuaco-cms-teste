@@ -1,5 +1,5 @@
 ---
-titulo: FINALMENTE
+titulo: TESTE 30s
 data: 2026-11-30
 resumo: Esta notícia foi criada através do Pages CMS.
 texto: >-
