@@ -1,4 +1,3 @@
-
 name: Atualizar conteúdos do site de testes
 
 on:
@@ -52,7 +51,6 @@ jobs:
           test "$FTP_HOST" = "hosting245.servers.org"
           test -n "$FTP_USER"
           test -n "$FTP_PASSWORD"
-
           curl --fail --show-error --silent \
             --resolve "hosting245.servers.org:21:62.233.41.75" \
             --ssl-reqd \
