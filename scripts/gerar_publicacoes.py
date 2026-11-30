@@ -2,7 +2,7 @@
 """Gera publicacoes.json a partir das coleções do Pages CMS; só stdlib."""
 import json,re,pathlib,datetime
 BASE=pathlib.Path(__file__).resolve().parents[1]
-ALLOWED=('titulo','data','resumo','texto','descricao','documento')
+ALLOWED=('titulo','data','resumo','texto','descricao','documento','imagem')
 def parse_md(text):
     text=text.lstrip('\ufeff').replace('\r\n','\n')
     if not text.startswith('---\n'):
