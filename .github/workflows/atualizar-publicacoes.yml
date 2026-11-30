@@ -51,6 +51,7 @@ jobs:
           test -n "$FTP_USER"
           test -n "$FTP_PASSWORD"
           curl --fail --show-error --silent \
+          --connect-to "${FTP_HOST}:21:ftp.margemconsulting.pt:21" \
             --ssl-reqd \
             --ftp-pasv \
             --connect-timeout 20 \
@@ -59,4 +60,3 @@ jobs:
             --user "$FTP_USER:$FTP_PASSWORD" \
             --upload-file publicacoes.json \
             "ftp://${FTP_HOST}:21/publicacoes.json"
-            --connect-to "${FTP_HOST}:21:ftp.margemconsulting.pt:21" \
