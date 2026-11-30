@@ -1,3 +1,4 @@
+
 name: Atualizar conteúdos do site de testes
 
 on:
@@ -48,10 +49,12 @@ jobs:
           set -euo pipefail
           test -s publicacoes.json
           test -n "$FTP_HOST"
+          test "$FTP_HOST" = "hosting245.servers.org"
           test -n "$FTP_USER"
           test -n "$FTP_PASSWORD"
+
           curl --fail --show-error --silent \
-          --connect-to "${FTP_HOST}:21:ftp.margemconsulting.pt:21" \
+            --resolve "hosting245.servers.org:21:62.233.41.75" \
             --ssl-reqd \
             --ftp-pasv \
             --connect-timeout 20 \
