@@ -1,0 +1,19 @@
+
+name: Verificar certificado FTPS
+
+on:
+  workflow_dispatch:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar certificado FTPS da WebHS
+        run: |
+          set -o pipefail
+          timeout 20 openssl s_client \
+            -starttls ftp \
+            -connect ftp.margemconsulting.pt:21 \
+            -servername ftp.margemconsulting.pt \
+            </dev/null 2>/dev/null |
+            openssl x509 -noout -subject -ext subjectAltName
