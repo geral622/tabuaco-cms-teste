@@ -1,10 +1,18 @@
 media:
+  - name: imagens
+    label: Imagens das notícias
+    input: media/imagens
+    output: https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/imagens
+    categories: [image]
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
   - name: documentos
     label: Documentos PDF
     input: media/documentos
     output: https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos
     categories: [document]
     extensions: [pdf]
+    rename: safe
 
 content:
   - name: noticias
@@ -29,6 +37,12 @@ content:
       - name: texto
         label: Conteúdo da notícia
         type: text
+      - name: imagem
+        label: Imagem da notícia (opcional)
+        type: image
+        options:
+          media: imagens
+          extensions: [jpg, jpeg, png, webp]
 
   - name: editais
     label: Editais e avisos
