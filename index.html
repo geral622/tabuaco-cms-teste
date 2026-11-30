@@ -1,15 +1,53 @@
 <!doctype html>
 <html lang="pt-PT">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Demonstração | Junta de Freguesia de Tabuaço</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tabuaço | Demonstração Pages CMS</title>
 <style>
-:root{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#15343d;background:#f5f7f7}*{box-sizing:border-box}body{margin:0}header{background:#fff;box-shadow:0 2px 12px #163c4511}nav{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:22px}nav strong{font-size:1.2rem}nav span{color:#438b7e;font-size:.83rem}.hero{background:linear-gradient(110deg,#123f4e,#177567);padding:75px 25px;color:white}.hero>div{max-width:1000px;margin:auto}h1{font-family:Georgia,serif;font-size:clamp(2.2rem,5vw,3.8rem);margin:.3em 0}.hero p{max-width:560px;line-height:1.6}.wrap{max-width:1000px;margin:35px auto;padding:0 22px}.flag{display:inline-block;background:#d8f7eb;color:#075440;border-radius:100px;padding:7px 12px;font-size:.8rem;font-weight:700}.card{background:white;border:1px solid #e2e9e8;border-radius:16px;padding:30px;margin-top:22px;box-shadow:0 8px 25px #0d33330b}.card h2{font-family:Georgia,serif;color:#133f4b;margin:.65em 0}.card p{line-height:1.65}.button{display:inline-block;background:#086d62;color:#fff;padding:13px 22px;border-radius:7px;text-decoration:none;font-weight:600}footer{max-width:1000px;margin:55px auto 25px;padding:0 22px;color:#62777b;font-size:.85rem}.hint{border-left:3px solid #d7a73e;padding-left:12px;color:#526d73;font-size:.9rem}#status{font-size:.85rem;color:#647f86;margin-top:10px}</style>
-</head><body>
-<header><nav><strong>Junta de Freguesia de Tabuaço <span>· Demonstração</span></strong><span>Site experimental, não oficial</span></nav></header>
-<section class="hero"><div><span class="flag">PROTÓTIPO</span><h1>Informação mais próxima<br>de todos os cidadãos.</h1><p>Este protótipo demonstra como a Junta poderá editar os conteúdos de um website personalizado através do Pages CMS.</p></div></section>
-<main class="wrap"><section class="card"><span class="flag">Editais e avisos</span><h2 id="titulo">A carregar edital...</h2><p id="descricao"></p><p id="data"></p><a class="button" id="botao" href="#" hidden>Consultar documento</a><p id="status" role="status"></p></section><p class="hint">Para testar: altera o título no Pages CMS, guarda e atualiza esta página quando o GitHub Pages concluir a publicação.</p></main>
-<footer>Protótipo técnico elaborado para demonstração. Não representa um website oficial da Junta de Freguesia.</footer>
+:root{--navy:#123b4c;--teal:#137767;--pale:#e9f6f2;--gray:#627781;--line:#dde8e8;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#1d3340;background:#f5f8f8}*{box-sizing:border-box}body{margin:0}header{background:#fff;border-bottom:1px solid var(--line)}.head{max-width:1080px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:22px 24px;gap:18px}.brand{font-weight:750;font-size:1.1rem}.demo{color:#667c84;font-size:.83rem}.hero{padding:58px 24px;background:linear-gradient(115deg,#103a4e,#14816b);color:#fff}.inner{max-width:1080px;margin:auto}.pill{display:inline-block;font-weight:700;font-size:.76rem;border-radius:25px;padding:7px 12px;color:#115744;background:#e1f7e9}.hero .pill{color:#144f43}h1{font-family:Georgia,serif;font-size:clamp(2.2rem,5vw,3.4rem);margin:16px 0}h2{font-family:Georgia,serif;font-size:1.7rem;margin:0 0 4px}.hero p{max-width:670px;line-height:1.6}.wrap{max-width:1080px;margin:40px auto;padding:0 24px}.section{margin:0 0 40px}.sectionHead{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-bottom:18px}.sectionHead p{margin:0;color:var(--gray);font-size:.9rem}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}.card{padding:24px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 24px #163d3d0b;min-height:180px}.card h3{font-size:1.08rem;line-height:1.35;margin:12px 0}.card p{line-height:1.55;margin:10px 0 0;color:#536b75}.date{font-size:.81rem;color:#70848e}.link{display:inline-flex;margin-top:18px;background:#0d786b;color:#fff;text-decoration:none;font-weight:600;border-radius:7px;padding:10px 14px}.msg{padding:20px;background:#f9fcfc;border:1px dashed #b8ced0;border-radius:12px;color:#607780}footer{padding:24px;color:#69808a;text-align:center;font-size:.85rem;border-top:1px solid var(--line)}.state{font-size:.78rem;color:#aac9bf;margin-top:18px}@media(max-width:620px){.head{align-items:flex-start;flex-direction:column}.sectionHead{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="head"><div class="brand">Junta de Freguesia de Tabuaço <span class="demo">· Protótipo</span></div><div class="demo">Demonstração técnica não oficial</div></div></header>
+<section class="hero"><div class="inner"><span class="pill">TESTE DE AUTONOMIA EDITORIAL</span><h1>Notícias, editais e documentos</h1><p>Esta página experimental apresenta conteúdos criados no Pages CMS e guardados no GitHub. É uma demonstração, não representa o site oficial da Junta.</p><div class="state" id="status" role="status">A consultar os conteúdos…</div></div></section>
+<main class="wrap"><section class="section"><div class="sectionHead"><h2>Notícias</h2><p>Conteúdos publicados através do Pages CMS</p></div><div id="noticias" class="cards"><div class="msg">A carregar notícias…</div></div></section><section class="section"><div class="sectionHead"><h2>Editais e avisos</h2><p>Documentos de demonstração, sem validade oficial</p></div><div id="editais" class="cards"><div class="msg">A carregar editais…</div></div></section></main>
+<footer>Protótipo criado para testar a integração Pages CMS + GitHub + WebHS. Não publicar dados reais nesta fase.</footer>
 <script>
-(async()=>{try{let r=await fetch('./conteudo.json',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);let c=await r.json();document.querySelector('#titulo').textContent=c.titulo||'Edital';document.querySelector('#descricao').textContent=c.descricao||'';document.querySelector('#data').textContent=c.data?'Publicado em: '+c.data:'';let a=document.querySelector('#botao');if(c.url_documento&&/^https:\/\//.test(c.url_documento)){a.hidden=false;a.href=c.url_documento;a.rel='noopener noreferrer';a.target='_blank'}document.querySelector('#status').textContent='Conteúdo carregado a partir de conteudo.json';}catch(e){document.querySelector('#titulo').textContent='Conteúdo indisponível';document.querySelector('#status').textContent='Não foi possível ler conteudo.json. Abre a página por um servidor (GitHub Pages), não como ficheiro local.'}})();
-</script></body></html>
+'use strict';
+const OWNER='geral622',REPO='tabuaco-cms-teste',BRANCH='main';
+const API=`https://api.github.com/repos/${OWNER}/${REPO}/contents/`;
+const RAW=`https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`;
+const $=id=>document.getElementById(id);
+const make=(name,cl,txt)=>{const el=document.createElement(name);if(cl)el.className=cl;if(txt!=null)el.textContent=txt;return el};
+const niceDate=s=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(s||''))return s||'Sem data';const [y,m,d]=s.split('-');return `${d}/${m}/${y}`};
+async function getJson(url){const r=await fetch(url,{cache:'no-store',headers:{'Accept':'application/json'}});if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json()}
+async function loadCollection(path){
+const items=await getJson(`${API}${encodeURIComponent(path)}?ref=${BRANCH}`);
+if(!Array.isArray(items))throw Error('Formato inesperado');
+const arr=items.filter(x=>x.type==='file'&&x.name.toLowerCase().endsWith('.json')).slice(0,30);
+const data=await Promise.all(arr.map(async x=>{const o=await getJson(`${RAW}${path}/${encodeURIComponent(x.name)}?t=${Date.now()}`);return {...o,_key:x.name}}));
+return data.sort((a,b)=>(b.data||'').localeCompare(a.data||''));
+}
+function render(id,items,kind){
+const root=$(id);root.replaceChildren();
+if(!items.length){root.append(make('div','msg','Ainda não existem publicações nesta secção.'));return}
+for(const item of items){
+const card=make('article','card');card.append(make('span','date',niceDate(item.data)));
+card.append(make('h3',null,item.titulo||'Sem título'));
+const text=kind==='noticias'?(item.resumo||item.texto):item.descricao;
+if(text)card.append(make('p',null,text));
+if(kind==='editais'&&item.documento){const href=String(item.documento);let u;try{u=new URL(href,location.origin)}catch{}if(u&&u.protocol==='https:'){const a=make('a','link','Consultar PDF');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';card.append(a)}}
+root.append(card)
+}
+}
+(async()=>{
+ const checks=await Promise.allSettled([loadCollection('noticias'),loadCollection('editais')]);
+ for(let i=0;i<2;i++){
+  const id=i?'editais':'noticias';const res=checks[i];
+  if(res.status==='fulfilled'){render(id,res.value,id)}else{$(id).replaceChildren(make('div','msg','Não foi possível carregar esta secção. Tenta atualizar a página mais tarde.'));console.error('Falha '+id,res.reason)}
+ }
+ $('status').textContent=checks.every(r=>r.status==='fulfilled')?'Conteúdos consultados no GitHub.':'Alguns conteúdos não puderam ser carregados.';
+})();
+</script>
+</body></html>

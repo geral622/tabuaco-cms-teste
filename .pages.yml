@@ -1,19 +1,57 @@
+media:
+  - name: documentos
+    label: Documentos PDF
+    input: media/documentos
+    output: https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos
+    categories: [document]
+    extensions: [pdf]
+
 content:
-  - name: edital
-    label: Edital de demonstração
-    type: file
-    path: conteudo.json
+  - name: noticias
+    label: Notícias
+    type: collection
+    path: noticias
+    view:
+      fields: [titulo, data]
+      default: { sort: data, order: desc }
     fields:
       - name: titulo
-        label: Título do edital
+        label: Título
         type: string
         required: true
-      - name: descricao
-        label: Texto explicativo
-        type: text
       - name: data
         label: Data de publicação
+        type: date
+        required: true
+      - name: resumo
+        label: Resumo
+        type: text
+      - name: texto
+        label: Conteúdo da notícia
+        type: text
+
+  - name: editais
+    label: Editais e avisos
+    type: collection
+    path: editais
+    view:
+      fields: [titulo, data]
+      default: { sort: data, order: desc }
+    fields:
+      - name: titulo
+        label: Título
         type: string
-      - name: url_documento
-        label: Ligação HTTPS para o PDF (opcional)
-        type: string
+        required: true
+      - name: data
+        label: Data de publicação
+        type: date
+        required: true
+      - name: descricao
+        label: Descrição
+        type: text
+      - name: documento
+        label: PDF do edital
+        type: file
+        options:
+          media: documentos
+          extensions: [pdf]
