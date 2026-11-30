@@ -1,5 +1,5 @@
 ---
-titulo: QUE COISA CHATA
+titulo: FINALMENTE
 data: 2026-11-30
 resumo: Esta notícia foi criada através do Pages CMS.
 texto: >-
