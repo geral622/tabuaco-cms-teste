@@ -1,0 +1,19 @@
+content:
+  - name: edital
+    label: Edital de demonstração
+    type: file
+    path: conteudo.json
+    fields:
+      - name: titulo
+        label: Título do edital
+        type: string
+        required: true
+      - name: descricao
+        label: Texto explicativo
+        type: text
+      - name: data
+        label: Data de publicação
+        type: string
+      - name: url_documento
+        label: Ligação HTTPS para o PDF (opcional)
+        type: string
