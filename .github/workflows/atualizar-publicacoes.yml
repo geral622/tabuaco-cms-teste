@@ -26,10 +26,10 @@ jobs:
         with:
           persist-credentials: true
 
-      - name: Gerar resumo público
+      - name: Gerar publicacoes.json
         run: python3 scripts/gerar_publicacoes.py
 
-      - name: Guardar resumo no repositório
+      - name: Guardar publicacoes.json no GitHub
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -38,26 +38,3 @@ jobs:
             git commit -m "Atualizar publicacoes do site"
             git push
           fi
-
-      - name: Publicar JSON na WebHS por FTPS explícito
-        env:
-          FTP_HOST: ${{ secrets.WEBHS_FTP_HOST }}
-          FTP_USER: ${{ secrets.WEBHS_FTP_USER }}
-          FTP_PASSWORD: ${{ secrets.WEBHS_FTP_PASSWORD }}
-        run: |
-          set -euo pipefail
-          test -s publicacoes.json
-          test -n "$FTP_HOST"
-          test "$FTP_HOST" = "hosting245.servers.org"
-          test -n "$FTP_USER"
-          test -n "$FTP_PASSWORD"
-          curl --fail --show-error --silent \
-            --resolve "hosting245.servers.org:21:62.233.41.75" \
-            --ssl-reqd \
-            --ftp-pasv \
-            --connect-timeout 20 \
-            --max-time 120 \
-            --retry 2 \
-            --user "$FTP_USER:$FTP_PASSWORD" \
-            --upload-file publicacoes.json \
-            "ftp://${FTP_HOST}:21/publicacoes.json"
