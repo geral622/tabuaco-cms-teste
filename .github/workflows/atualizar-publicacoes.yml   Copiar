@@ -1,0 +1,34 @@
+name: Atualizar conteúdos do site de testes
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'noticias/**'
+      - 'editais/**'
+      - 'scripts/gerar_publicacoes.py'
+      - '.github/workflows/atualizar-publicacoes.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicacoes-main
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter ficheiros
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Gerar resumo publico
+        run: python3 scripts/gerar_publicacoes.py
+      - name: Guardar resumo no repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publicacoes.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualizar publicacoes do site"
+            git push
+          fi
