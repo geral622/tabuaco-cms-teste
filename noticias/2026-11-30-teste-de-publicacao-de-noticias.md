@@ -1,5 +1,5 @@
 ---
-titulo: NOTICIA DE RUI BARRADAS
+titulo: QUE COISA CHATA
 data: 2026-11-30
 resumo: Esta notícia foi criada através do Pages CMS.
 texto: >-
