@@ -15,7 +15,11 @@ def parse_md(text):
     def flush():
         nonlocal current,buf
         if current:
-            if style=='>':out[current]=' '.join(x.strip() for x in buf if x.strip())
+            if style=='>':
+                # YAML folded: juntar linhas simples, mas preservar parágrafos
+                import re as _re
+                raw='\n'.join(buf).strip()
+                out[current]=_re.sub(r'(?<=\S)\n(?=\S)', ' ', raw)
             else:out[current]='\n'.join(buf).strip()
         current=None;buf=[]
     for line in head:
