@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T00:38:15.623127+00:00",
+  "gerado_em": "2026-12-01T00:42:37.822164+00:00",
   "noticias": [
     {
       "titulo": "Notícia experimental do website",
@@ -8,12 +8,5 @@
       "texto": "Conteúdo fictício e exclusivamente destinado à validação do Pages CMS."
     }
   ],
-  "editais": [
-    {
-      "titulo": "Edital experimental n.º 01",
-      "data": "2026-11-30",
-      "descricao": "Edital de demonstração. Não se trata de um documento oficial.",
-      "documento": ""
-    }
-  ]
+  "editais": []
 }
