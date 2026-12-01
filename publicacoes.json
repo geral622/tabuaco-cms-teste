@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T00:57:13.047990+00:00",
+  "gerado_em": "2026-12-01T00:58:12.717231+00:00",
   "noticias": [
     {
       "titulo": "Atendimento ao cidadão: informação mais simples e acessível",
@@ -50,6 +50,12 @@
       "data": "2026-12-01",
       "descricao": "Exemplo de comunicação sobre organização de atendimento, pedidos de informação e canais de contacto. Este edital exemplificativo descreve como poderiam ser comunicadas informações sobre os canais de atendimento, a apresentação de pedidos e a consulta dos serviços disponíveis. Não estabelece horários reais nem altera procedimentos em vigor. A publicação oficial exigiria identificação do órgão competente, data de aprovação quando aplicável e assinatura autorizada.",
       "documento": "https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos/edital-01-atendimento.pdf"
+    },
+    {
+      "titulo": "Edital demonstrativo | Consulta de documentos",
+      "data": "2026-12-01",
+      "descricao": "Exemplo de aviso sobre disponibilização de documentação para consulta e esclarecimento. Exemplo de comunicação sobre disponibilização de documentos para consulta pública ou esclarecimento. Numa situação real, o documento deveria especificar os materiais disponibilizados, o local ou endereço de consulta, o período aplicável e a entidade responsável. Todos esses elementos seriam confirmados antes da publicação.",
+      "documento": "https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos/edital-02-consulta-de-documentos.pdf"
     }
   ]
 }
