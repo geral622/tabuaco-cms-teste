@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T00:59:14.166065+00:00",
+  "gerado_em": "2026-12-01T01:00:01.258104+00:00",
   "noticias": [
     {
       "titulo": "Atendimento ao cidadão: informação mais simples e acessível",
@@ -62,6 +62,12 @@
       "data": "2026-12-01",
       "descricao": "Exemplo de aviso sobre disponibilização de documentação para consulta e esclarecimento. Exemplo de comunicação sobre disponibilização de documentos para consulta pública ou esclarecimento. Numa situação real, o documento deveria especificar os materiais disponibilizados, o local ou endereço de consulta, o período aplicável e a entidade responsável. Todos esses elementos seriam confirmados antes da publicação.",
       "documento": "https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos/edital-02-consulta-de-documentos.pdf"
+    },
+    {
+      "titulo": "Edital demonstrativo | Reunião e participação cívica",
+      "data": "2026-12-01",
+      "descricao": "Exemplo de convocatória informativa, com organização clara de temas e documentação de apoio. Exemplo de divulgação de uma oportunidade de participação cívica ou reunião temática. Numa publicação real, seriam obrigatórias a confirmação da iniciativa, a identificação dos participantes elegíveis, a agenda, o local, a data e os meios de inscrição ou contacto. Este documento não constitui convocatória oficial.",
+      "documento": "https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos/edital-04-participacao-civica.pdf"
     }
   ]
 }
