@@ -6,6 +6,9 @@ on:
     paths:
       - 'noticias/**'
       - 'editais/**'
+      - 'atas/**'
+      - 'media/**'
+      - '.pages.yml'
       - 'scripts/gerar_publicacoes.py'
       - '.github/workflows/atualizar-publicacoes.yml'
   workflow_dispatch:
