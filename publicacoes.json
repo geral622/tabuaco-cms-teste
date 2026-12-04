@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T09:21:20.477085+00:00",
+  "gerado_em": "2026-12-04T09:26:39.455079+00:00",
   "noticias": [
     {
       "titulo": "Atendimento ao cidadão: informação mais simples e acessível",
@@ -70,5 +70,13 @@
       "documento": "https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos/edital-04-participacao-civica.pdf"
     }
   ],
-  "atas": []
+  "atas": [
+    {
+      "titulo": "Ata demonstrativa de reunião ordinária",
+      "data": "2026-12-04",
+      "descricao": "Documento fictício destinado exclusivamente à demonstração das funcionalidades do website institucional.",
+      "documento": "https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos/ata-demonstrativa.pdf",
+      "orgao": "Junta de Freguesia"
+    }
+  ]
 }
