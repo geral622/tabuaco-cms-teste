@@ -27,17 +27,31 @@ jobs:
       - name: Obter ficheiros
         uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: true
 
-      - name: Gerar publicacoes.json
-        run: python3 scripts/gerar_publicacoes.py
-
-      - name: Guardar publicacoes.json no GitHub
+      - name: Gerar e guardar publicacoes.json no GitHub
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add publicacoes.json
-          if ! git diff --cached --quiet; then
+          for tentativa in 1 2 3 4 5; do
+            echo "Tentativa ${tentativa}: obter versão mais recente de main"
+            git fetch --no-tags origin main
+            git reset --hard FETCH_HEAD
+            python3 scripts/gerar_publicacoes.py
+            git add publicacoes.json
+            if git diff --cached --quiet; then
+              echo "Sem alterações a publicar."
+              exit 0
+            fi
             git commit -m "Atualizar publicacoes do site"
-            git push
-          fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push recusado ou indisponível; voltar a gerar sobre main atualizado."
+            if [ "$tentativa" -lt 5 ]; then sleep $((tentativa * 2)); fi
+          done
+          echo "::error::Não foi possível publicar após cinco tentativas."
+          exit 1
