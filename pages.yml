@@ -1,0 +1,110 @@
+media:
+  - name: imagens
+    label: Imagens das notícias
+    input: media/imagens
+    output: https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/imagens
+    categories: [image]
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+  - name: documentos
+    label: Documentos PDF
+    input: media/documentos
+    output: https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos
+    categories: [document]
+    extensions: [pdf]
+    rename: safe
+
+content:
+  - name: noticias
+    label: Notícias
+    type: collection
+    path: noticias
+    view:
+      fields: [titulo, data]
+      default: { sort: data, order: desc }
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: data
+        label: Data de publicação
+        type: date
+        required: true
+      - name: resumo
+        label: Resumo
+        type: text
+      - name: texto
+        label: Conteúdo da notícia
+        type: text
+      - name: imagem_alt
+        label: Descrição alternativa da imagem (se informativa)
+        type: string
+        description: Descreva o conteúdo relevante da fotografia; deixe vazio apenas se decorativa.
+      - name: imagem
+        label: Imagem da notícia (opcional)
+        type: image
+        options:
+          media: imagens
+          extensions: [jpg, jpeg, png, webp]
+
+  - name: editais
+    label: Editais e avisos
+    type: collection
+    path: editais
+    view:
+      fields: [titulo, data]
+      default: { sort: data, order: desc }
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: data
+        label: Data de publicação
+        type: date
+        required: true
+      - name: descricao
+        label: Descrição
+        type: text
+      - name: documento
+        label: PDF do edital
+        type: file
+        options:
+          media: documentos
+          extensions: [pdf]
+
+  - name: atas
+    label: Atas
+    type: collection
+    path: atas
+    view:
+      fields: [titulo, data, orgao]
+      default: { sort: data, order: desc }
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: data
+        label: Data da reunião
+        type: date
+        required: true
+      - name: orgao
+        label: Órgão autárquico
+        type: select
+        required: true
+        options:
+          values:
+            - Junta de Freguesia
+            - Assembleia de Freguesia
+      - name: descricao
+        label: Descrição (opcional)
+        type: text
+      - name: documento
+        label: Ata em PDF acessível
+        type: file
+        required: true
+        options:
+          media: documentos
+          extensions: [pdf]
