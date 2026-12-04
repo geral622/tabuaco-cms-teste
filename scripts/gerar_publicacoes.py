@@ -2,7 +2,7 @@
 """Gera publicacoes.json a partir das coleções do Pages CMS; só stdlib."""
 import json,re,pathlib,datetime
 BASE=pathlib.Path(__file__).resolve().parents[1]
-ALLOWED=('titulo','data','resumo','texto','descricao','documento','imagem')
+ALLOWED=('titulo','data','resumo','texto','descricao','documento','imagem','imagem_alt','orgao')
 def parse_md(text):
     text=text.lstrip('\ufeff').replace('\r\n','\n')
     if not text.startswith('---\n'):
@@ -58,6 +58,6 @@ def read_collection(name):
     result.sort(key=lambda d:d.get('data',''),reverse=True)
     return result
 
-output={'gerado_em':datetime.datetime.now(datetime.timezone.utc).isoformat(),'noticias':read_collection('noticias'),'editais':read_collection('editais')}
+output={'gerado_em':datetime.datetime.now(datetime.timezone.utc).isoformat(),'noticias':read_collection('noticias'),'editais':read_collection('editais'),'atas':read_collection('atas')}
 (BASE/'publicacoes.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-print('Ficheiro gerado:',len(output['noticias']),'notícias e',len(output['editais']),'editais')
+print('Ficheiro gerado:',len(output['noticias']),'notícias e',len(output['editais']),'editais e',len(output['atas']),'atas')
