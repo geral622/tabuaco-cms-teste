@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T01:13:20.335338+00:00",
+  "gerado_em": "2026-12-04T09:06:06.881233+00:00",
   "noticias": [
     {
       "titulo": "Atendimento ao cidadão: informação mais simples e acessível",
@@ -69,5 +69,6 @@
       "descricao": "Exemplo de convocatória informativa, com organização clara de temas e documentação de apoio.\n\n\nExemplo de divulgação de uma oportunidade de participação cívica ou reunião temática. Numa publicação real, seriam obrigatórias a confirmação da iniciativa, a identificação dos participantes elegíveis, a agenda, o local, a data e os meios de inscrição ou contacto. Este documento não constitui convocatória oficial.",
       "documento": "https://raw.githubusercontent.com/geral622/tabuaco-cms-teste/main/media/documentos/edital-04-participacao-civica.pdf"
     }
-  ]
+  ],
+  "atas": []
 }
